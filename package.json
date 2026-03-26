@@ -1,0 +1,21 @@
+{
+  "name": "gerenciador-de-tarefas",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "dev": "tsx --watch src/server.ts"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/erikcabral-glitch/Gerenciador-de-tarefas.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "bugs": {
+    "url": "https://github.com/erikcabral-glitch/Gerenciador-de-tarefas/issues"
+  },
+  "homepage": "https://github.com/erikcabral-glitch/Gerenciador-de-tarefas#readme"
+}
